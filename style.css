@@ -1,0 +1,66 @@
+/* Fondo negro y centrado vertical y horizontal */
+body {
+    background: #000;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Estilos y animación para el h1 con clase Animacion */
+.Animacion{
+    font-size: 3rem; /* Tamaño grande de fuente */
+    font-family: 'Arial Black', Arial, sans-serif; /* Fuente llamativa */
+    color: #e67e22; /* Color inicial */
+    letter-spacing: 2px; /* Espaciado entre letras */
+    padding: 20px 40px; /* Espaciado interno */
+    border-radius: 20px; /* Bordes redondeados */
+    box-shadow: 0 0 30px #e67e22; /* Sombra inicial */
+    animation: moverColor 4s infinite alternate; /* Aplica la animación */
+    transition: box-shadow 0.3s; /* Transición suave de la sombra */
+}
+
+/* Animación moverColor:
+   - Mueve el texto de izquierda a derecha
+   - Cambia el color y el fondo
+   - Cambia la sombra y el tamaño
+   - Rota ligeramente el texto */
+@keyframes moverColor {
+    0% {
+        transform: translateX(0) scale(1) rotate(0deg);
+        color: #e67e22;
+        background: rgba(230,126,34,0.1);
+        text-shadow: 2px 2px 10px #e67e22;
+        box-shadow: 0 0 30px #e67e22;
+    }
+    25% {
+        transform: translateX(80px) scale(1.1) rotate(-5deg);
+        color: #1abc9c;
+        background: rgba(26,188,156,0.1);
+        text-shadow: 2px 2px 20px #1abc9c;
+        box-shadow: 0 0 40px #1abc9c;
+    }
+    50% {
+        transform: translateX(0) scale(1.2) rotate(5deg);
+        color: #9b59b6;
+        background: rgba(155,89,182,0.1);
+        text-shadow: 2px 2px 30px #9b59b6;
+        box-shadow: 0 0 50px #9b59b6;
+    }
+    75% {
+        transform: translateX(-80px) scale(1.1) rotate(-5deg);
+        color: #f1c40f;
+        background: rgba(241,196,15,0.1);
+        text-shadow: 2px 2px 20px #f1c40f;
+        box-shadow: 0 0 40px #f1c40f;
+    }
+    100% {
+        transform: translateX(0) scale(1) rotate(0deg);
+        color: #e67e22;
+        background: rgba(230,126,34,0.1);
+        text-shadow: 2px 2px 10px #e67e22;
+        box-shadow: 0 0 30px #e67e22;
+    }
+}
